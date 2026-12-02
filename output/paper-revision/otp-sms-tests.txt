@@ -1,0 +1,29 @@
+Revision date: 15 November 2026 (Asia/Manila)
+Command: node --test scripts/registration-otp.test.mjs scripts/sms-provider.test.mjs
+Exit code: 0
+
+✔ OTP is six digits and hashes bind code, challenge, phone and registration details (4.769ms)
+✔ TextBee OTP request uses a dedicated fixed message; rejects uncertain or failed sends (50.1572ms)
+✔ database enforces expiry, five attempts, resend invalidation, rate limits, one-time use and private access (3833.4784ms)
+✔ registration endpoint refuses missing/invalid OTP and creates an account only after atomic verification (301.2627ms)
+✔ verified profile completion handles Auth metadata applied after INSERT and never duplicates profiles or notifications (23.7019ms)
+✔ ordinary updates never call any provider (5.104ms)
+✔ revision and ready-for-release send fixed actionable templates (56.9983ms)
+✔ invalid number never reaches provider (0.6504ms)
+✔ uncertain delivery is never reported as accepted (2.1888ms)
+✔ title allowlist is exact and missing title fails closed (0.4147ms)
+✔ TextBee requires server credentials and validates optional SIM selection (1.1391ms)
+✔ TextBee sends fixed templates to the configured device and stores only accepted batch status (4.836ms)
+✔ TextBee errors and ambiguous replies are not marked accepted (4.5899ms)
+✔ TextBee slot configuration validates indexes and overrides legacy subscription selection (0.7231ms)
+✔ OTP and application notifications explicitly send through the configured SIM slot (5.4177ms)
+✔ Engineering and MPDC revision texts include the actual reason and direct clients to Engineering (0.6921ms)
+✔ release texts tell clients to collect their building or occupancy permit at Engineering (0.275ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5587.2301

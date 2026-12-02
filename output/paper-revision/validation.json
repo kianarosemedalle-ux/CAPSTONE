@@ -1,0 +1,33 @@
+{
+  "source_sha256": "0a53f6303108354e944a369b7daca3d76d1b37ccb177d917c96393779599db8f",
+  "source_unchanged": true,
+  "output": "C:\\Users\\janrim\\Desktop\\kiana's code\\Myfolders\\Capstone files\\CAPSTONES-20261110T130214Z-1-001\\output\\paper-revision\\CAPSTONE_PAPERS_yaya_REVISED.docx",
+  "xml_valid": true,
+  "zip_crc_valid": true,
+  "replacement_diagrams": 5,
+  "references": 25,
+  "marked_items": 137,
+  "test_runs": [
+    {
+      "command": [
+        "node",
+        "--test",
+        "scripts/registration-otp.test.mjs",
+        "scripts/sms-provider.test.mjs"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "node",
+        "scripts/test-db.mjs"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "source_excerpts_verbatim": true,
+  "all_body_citations_resolve": true,
+  "run_property_order_valid": true,
+  "image_aspect_ratios_preserved": true,
+  "revised_sha256": "15d456359a9adfc5b51239fe80a7be6fe4d4a78240e36c935e38e5ec5625f960"
+}

@@ -1,0 +1,27 @@
+Revision date: 15 November 2026 (Asia/Manila)
+Command: node scripts/test-db.mjs
+Exit code: 0
+
+Migration OK: 001_core.sql
+Migration OK: 002_workflows.sql
+Migration OK: 003_security.sql
+Migration OK: 004_mayor_routing.sql
+Migration OK: 005_paper_release.sql
+Migration OK: 006_engineering_receives_signed_papers.sql
+Migration OK: 007_office_sms.sql
+Migration OK: 008_qr_tracking.sql
+Migration OK: 009_tracking_office_remarks.sql
+Migration OK: 010_supporting_document_images.sql
+Migration OK: 011_occupancy_form_details.sql
+Migration OK: 012_engineering_document_verification.sql
+Migration OK: 013_permit_reference_prefix.sql
+Migration OK: 014_personal_login_logs.sql
+Migration OK: 015_client_notification_sms.sql
+Migration OK: 016_client_registration_notifications.sql
+Migration OK: 017_disable_application_sms.sql
+Migration OK: 018_building_application_number.sql
+Migration OK: 019_reserve_building_application_number.sql
+Migration OK: 020_building_applicant_order.sql
+Migration OK: 021_document_image_formats.sql
+Migration OK: 022_registration_otp.sql
+PASS: 122 authorization/workflow assertions; sequential lifecycle, parallel revision/approval gates and Admin management.
